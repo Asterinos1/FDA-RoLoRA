@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you find this work or codebase helpful in your research, please cite it using the metadata from this file."
+title: "FDA-RoLoRA: Federated Dynamic Averaging for Robust Low-Rank Adaptation"
+type: software
+authors:
+  - family-names: Karalis
+    given-names: Asterinos
+    email: "karalhs.as@gmail.com"
+    affiliation: "School of Electrical and Computer Engineering, Technical University of Crete"
+repository-code: "https://github.com/Asterinos1/FDA-RoLoRA"
+url: "https://github.com/Asterinos1/FDA-RoLoRA"
+abstract: >-
+  Official codebase and experimental evaluation for FDA-RoLoRA, an algorithmic
+  formulation combining Federated Dynamic Averaging (FDA) with Robust Low-Rank
+  Adaptation (RoLoRA) via alternating low-rank matrix updates and decoupled,
+  variance-driven synchronization thresholds.
+keywords:
+  - federated-learning
+  - low-rank-adaptation
+  - lora
+  - rolora
+  - federated-dynamic-averaging
+  - parameter-efficient-fine-tuning
+license: MIT
+version: 1.0.0
+date-released: "2026-11-02"
+preferred-citation:
+  type: thesis
+  thesis-type: "Diploma Thesis"
+  title: "Investigating the Applicability of Federated Dynamic Averaging in Federated Low-Rank Adaptation Architectures"
+  authors:
+    - family-names: Karalis
+      given-names: Asterinos
+      email: "karalhs.as@gmail.com"
+      affiliation: "School of Electrical and Computer Engineering, Technical University of Crete"
+  institution:
+    name: "School of Electrical and Computer Engineering, Technical University of Crete"
+  year: 2026
+  url: "https://github.com/Asterinos1/FDA-RoLoRA"
